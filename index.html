@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>SportNews - Sport Yangiliklari</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #1a1a2e; color: white; }
+        header { background: #16213e; padding: 1rem; }
+        nav { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #e94560; }
+        .menu { list-style: none; display: flex; gap: 20px; }
+        .menu a { color: white; text-decoration: none; }
+        .menu a.active { color: #e94560; }
+        main { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+        .hero { background: linear-gradient(135deg, #e94560, #0f3460); padding: 3rem; border-radius: 15px; margin-bottom: 2rem; }
+        .hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+        .live { background: #e94560; color: white; padding: 0.3rem 1rem; border-radius: 5px; font-size: 0.8rem; display: inline-block; margin-bottom: 1rem; }
+        h2 { color: #e94560; margin-bottom: 1rem; border-bottom: 2px solid #e94560; padding-bottom: 0.5rem; }
+        .news-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+        .main-news { display: flex; flex-direction: column; gap: 15px; }
+        .news-card { background: #16213e; padding: 1rem; border-radius: 10px; display: flex; gap: 1rem; }
+        .news-card .img { width: 120px; height: 80px; background: #0f3460; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 2rem; }
+        .news-card h3 { font-size: 1rem; margin-bottom: 0.3rem; }
+        .news-card .time { color: #888; font-size: 0.8rem; }
+        .sidebar { background: #16213e; padding: 1rem; border-radius: 10px; }
+        .sidebar h3 { color: #e94560; margin-bottom: 1rem; }
+        .sidebar-item { padding: 0.8rem 0; border-bottom: 1px solid #0f3460; }
+        .sidebar-item .num { color: #e94560; font-weight: bold; margin-right: 10px; }
+        .categories { display: flex; gap: 10px; margin-bottom: 2rem; flex-wrap: wrap; }
+        .cat { background: #16213e; padding: 0.5rem 1rem; border-radius: 20px; text-decoration: none; color: white; }
+        .cat:hover, .cat.active { background: #e94560; }
+        .league-table { background: #16213e; padding: 1rem; border-radius: 10px; }
+        .league-table table { width: 100%; border-collapse: collapse; }
+        .league-table th, .league-table td { padding: 0.8rem; text-align: left; border-bottom: 1px solid #0f3460; }
+        .league-table th { color: #e94560; }
+        .league-table tr:first-child { color: #4caf50; }
+        footer { background: #16213e; text-align: center; padding: 1rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">⚽ SportNews</div>
+            <ul class="menu">
+                <li><a href="#" class="active">Bosh</a></li>
+                <li><a href="#">Futbol</a></li>
+                <li><a href="#">Tennis</a></li>
+                <li><a href="#">Boks</a></li>
+                <li><a href="#">Umumiy</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <span class="live">🔴 CANLI</span>
+            <h1>Paxtakor - Al Ahly | Superkubik 2026</h1>
+            <p>Jarima daqiqasi 45+2 | Paxtakor 1-0 oldinda</p>
+        </section>
+        <div class="categories">
+            <a href="#" class="cat active">🔥 Hammasi</a>
+            <a href="#" class="cat">⚽ Futbol</a>
+            <a href="#" class="cat">🎾 Tennis</a>
+            <a href="#" class="cat">🥊 Boks</a>
+            <a href="#" class="cat">🏀 Basketbol</a>
+        </div>
+        <div class="news-grid">
+            <div class="main-news">
+                <h2>📰 So'nggi Yangiliklar</h2>
+                <div class="news-card">
+                    <div class="img">🏆</div>
+                    <div><h3>Paxtakor Superkubik g'olibi!</h3><p>Jamoamiz yana bir chempionlikni qo'lga kiritdi...</p><span class="time">2 soat oldin</span></div>
+                </div>
+                <div class="news-card">
+                    <div class="img">⚽</div>
+                    <div><h3>Messi Inter Miami bilan shartnoma uzaytirdi</h3><p>Argentinalik futbolchi yana 2 yil Klubda qoladi...</p><span class="time">4 soat oldin</span></div>
+                </div>
+                <div class="news-card">
+                    <div class="img">🎾</div>
+                    <div><h3>Jonik o'zbek tennischisiga qarshi g'alaba</h3><p>Dubai chempionatida muvaffaqiyat...</p><span class="time">5 soat oldin</span></div>
+                </div>
+                <div class="news-card">
+                    <div class="img">🥊</div>
+                    <div><h3>Ustoqin bokschilarimiz oltin medal</h3><p>Osiyo chempionatidan 2 ta oltin...</p><span class="time">6 soat oldin</span></div>
+                </div>
+            </div>
+            <div class="sidebar">
+                <h3>🔥 Trend</h3>
+                <div class="sidebar-item"><span class="num">1</span> Paxtakor chempion</div>
+                <div class="sidebar-item"><span class="num">2</span> Messi yangi rekord</div>
+                <div class="sidebar-item"><span class="num">3</span> O'zbek tennis</div>
+                <div class="sidebar-item"><span class="num">4</span> Boks chempionati</div>
+                <div class="sidebar-item"><span class="num">5</span> CR7 natija</div>
+                <br>
+                <div class="league-table">
+                    <h3>📊 O'zbek Ligasi</h3>
+                    <table>
+                        <tr><th>#</th><th>Jamoa</th><th>O</th><th>O'</th></tr>
+                        <tr><td>1</td><td>Paxtakor</td><td>20</td><td>18</td></tr>
+                        <tr><td>2</td><td>Nasaf</td><td>20</td><td>15</td></tr>
+                        <tr><td>3</td><td>Metallurg</td><td>20</td><td>12</td></tr>
+                        <tr><td>4</td><td>Neftchi</td><td>20</td><td>11</td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 SportNews | Tel: +998 90 000-55-66</p></footer>
+</body>
+</html>
